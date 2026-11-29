@@ -527,185 +527,170 @@
   "quotidien": false,
   "match": "salle a\\b|force lourde|^(?!.*pas de salle jambes)(?!.*pas rattrap)(?!.*salle b\\b).*jambes",
   "niveau": "2",
-  "notes": "Charge : finis chaque série en pouvant en faire encore 2. Si la dernière série passe facilement, +2,5 kg la semaine suivante. Note tes charges. Version kiné (30/11) : 3 séries à 70 % des charges, sans Nordic. Ni la veille d'une séance dure, ni le jour du kiné.",
+  "notes": "Principe Alfie Manthorpe : lourd, peu de répétitions, jamais à l'échec (finis chaque série en pouvant en faire encore 2), pour courir normalement le lendemain. +2,5 kg quand la dernière série passe facilement. Note tes charges. Version kiné (30/11) : 3 séries à 70 %, sans Nordic. Ni la veille d'une séance dure, ni le jour du kiné.",
   "niveaux": {
    "1": {
     "titre": "Version kiné",
-    "duree": "50'",
+    "duree": "60'",
     "quand": "Période kiné (jusqu’au 3/12) et semaine allégée : 3 séries à 70 %, sans Nordic",
     "exercices": [
      {
-      "nom": "Échauffement : vélo 5', monster walk élastique 2×10, pont 2×10, goblet squat léger 2×8",
+      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
       "dosage": "10'",
-      "consigne": "Prépare hanches et genoux à porter lourd."
+      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Trap bar deadlift (ou soulevé de terre à la barre)",
-      "dosage": "3 séries à 70 % des charges · 4×5 lourd, 2'30 de récup",
-      "consigne": "La force de base de tout le bas du corps, sans aucun choc pour le tibia.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+trap+bar+deadlift+runners"
+      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
+      "dosage": "10'",
+      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Bulgarian split squat, haltères",
-      "dosage": "3 séries à 70 % des charges · 4×6/côté, lourd",
-      "consigne": "Fessier et quadri sur une jambe, comme en course.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+bulgarian+split+squat+runners"
-     },
-     {
-      "nom": "Hip thrust à la barre",
-      "dosage": "3 séries à 70 % des charges · 4×6-8, 2 s en haut",
-      "consigne": "Le grand fessier : la poussée en montée et en course.",
-      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
-     },
-     {
-      "nom": "RDL 1 jambe haltère (sans Nordic)",
-      "dosage": "3×8/côté, 70 %",
-      "consigne": "Version kiné : pas de Nordic curl.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+renforcement+ischios+trail"
-     },
-     {
-      "nom": "Mollets assis à la machine (soléaire)",
-      "dosage": "3 séries à 70 % des charges · 4×8-10 lourd, descente en 3 s",
-      "consigne": "Le muscle n°1 contre la périostite.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+seated+calf+raise+soleus"
-     },
-     {
-      "nom": "Mollets debout (smith ou machine), genou tendu",
-      "dosage": "3 séries à 70 % des charges · 3×8 lourd",
-      "consigne": "Gastrocnémien : la raideur du ressort.",
-      "video": "https://www.youtube.com/results?search_query=standing+calf+raise+smith+machine+runners"
-     },
-     {
-      "nom": "Finisher : mollet 1 pied isométrique contre la barre bloquée",
-      "dosage": "3 séries à 70 % des charges · 3×30 s/côté, poussée maximale",
-      "consigne": "L'isométrique lourde renforce le tendon et calme le tibia.",
+      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
+      "dosage": "3×20 s/côté",
+      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
       "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
      },
      {
-      "nom": "Relevés de pointe lestés (tibial)",
-      "dosage": "3 séries à 70 % des charges · 3×15",
-      "consigne": "Devant du tibia.",
-      "video": "https://www.youtube.com/results?search_query=tibialis+raise+weighted"
+      "nom": "D. Trap bar deadlift",
+      "dosage": "3×5 à 70 %, 2'30 de récup",
+      "consigne": "La force de base, sans choc pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "E. Accessoire, 3 tours : mollet 1 pied debout lesté (sans Nordic)",
+      "dosage": "3×10-12/côté à 70 %",
+      "consigne": "Ischios et mollet : la foulée et la périostite.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
+      "dosage": "3 séries à 70 % · 3×8/côté + 3×10 + 3×6-8",
+      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
+      "dosage": "3 séries à 70 % · 3×45 s + 3×10/côté",
+      "consigne": "Gainage, anti-rotation.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
+      "dosage": "3 séries à 70 % · 3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
+      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
    },
    "2": {
-    "titre": "Force lourde (coach)",
-    "duree": "60'",
+    "titre": "Force lourde (Team Makou + coach)",
+    "duree": "70'",
     "quand": "Le mercredi",
     "exercices": [
      {
-      "nom": "Échauffement : vélo 5', monster walk élastique 2×10, pont 2×10, goblet squat léger 2×8",
+      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
       "dosage": "10'",
-      "consigne": "Prépare hanches et genoux à porter lourd."
+      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Trap bar deadlift (ou soulevé de terre à la barre)",
-      "dosage": "4×5 lourd, 2'30 de récup",
-      "consigne": "La force de base de tout le bas du corps, sans aucun choc pour le tibia.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+trap+bar+deadlift+runners"
+      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
+      "dosage": "10'",
+      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Bulgarian split squat, haltères",
-      "dosage": "4×6/côté, lourd",
-      "consigne": "Fessier et quadri sur une jambe, comme en course.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+bulgarian+split+squat+runners"
-     },
-     {
-      "nom": "Hip thrust à la barre",
-      "dosage": "4×6-8, 2 s en haut",
-      "consigne": "Le grand fessier : la poussée en montée et en course.",
-      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
-     },
-     {
-      "nom": "Superset : RDL 1 jambe haltère + Nordic curl",
-      "dosage": "3×8/côté + 3×4-5 (descente en 4-5 s)",
-      "consigne": "Ischios : le moteur de la foulée, et la protection quand on accélère.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+renforcement+ischios+trail"
-     },
-     {
-      "nom": "Mollets assis à la machine (soléaire)",
-      "dosage": "4×8-10 lourd, descente en 3 s",
-      "consigne": "Le muscle n°1 contre la périostite.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+seated+calf+raise+soleus"
-     },
-     {
-      "nom": "Mollets debout (smith ou machine), genou tendu",
-      "dosage": "3×8 lourd",
-      "consigne": "Gastrocnémien : la raideur du ressort.",
-      "video": "https://www.youtube.com/results?search_query=standing+calf+raise+smith+machine+runners"
-     },
-     {
-      "nom": "Finisher : mollet 1 pied isométrique contre la barre bloquée",
-      "dosage": "3×30 s/côté, poussée maximale",
-      "consigne": "L'isométrique lourde renforce le tendon et calme le tibia.",
+      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
+      "dosage": "4×20 s/côté, poussée maximale",
+      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
       "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
      },
      {
-      "nom": "Relevés de pointe lestés (tibial)",
-      "dosage": "3×15",
-      "consigne": "Devant du tibia.",
-      "video": "https://www.youtube.com/results?search_query=tibialis+raise+weighted"
+      "nom": "D. Trap bar deadlift",
+      "dosage": "4×5 lourd, 2'30 de récup",
+      "consigne": "La force de base, sans choc pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "E. Accessoire, 4 tours : Nordic excentrique + mollet 1 pied debout lesté",
+      "dosage": "4×4-5 (descente en 4-5 s) + 4×10-12/côté",
+      "consigne": "Ischios et mollet : la foulée et la périostite.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
+      "dosage": "3×8/côté + 3×10 + 3×6-8",
+      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
+      "dosage": "3×45 s + 3×10/côté",
+      "consigne": "Gainage, anti-rotation.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
+      "dosage": "3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
+      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
    },
    "3": {
     "titre": "Force lourde +",
-    "duree": "65'",
+    "duree": "75'",
     "quand": "Quand le N2 passe facilement 2 semaines de suite, tibias verts. Pas de plyo en Salle A.",
     "exercices": [
      {
-      "nom": "Échauffement : vélo 5', monster walk élastique 2×10, pont 2×10, goblet squat léger 2×8",
+      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
       "dosage": "10'",
-      "consigne": "Prépare hanches et genoux à porter lourd."
+      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Trap bar deadlift (ou soulevé de terre à la barre)",
-      "dosage": "5×5 lourd, 2'30 de récup",
-      "consigne": "La force de base de tout le bas du corps, sans aucun choc pour le tibia.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+trap+bar+deadlift+runners"
+      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
+      "dosage": "10'",
+      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Bulgarian split squat, haltères",
-      "dosage": "5×6/côté, lourd",
-      "consigne": "Fessier et quadri sur une jambe, comme en course.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+bulgarian+split+squat+runners"
-     },
-     {
-      "nom": "Hip thrust à la barre",
-      "dosage": "4×6-8, 2 s en haut",
-      "consigne": "Le grand fessier : la poussée en montée et en course.",
-      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
-     },
-     {
-      "nom": "Superset : RDL 1 jambe haltère + Nordic curl",
-      "dosage": "3×8/côté + 3×4-5 (Nordic : descente en 6 s)",
-      "consigne": "Ischios : le moteur de la foulée, et la protection quand on accélère.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+renforcement+ischios+trail"
-     },
-     {
-      "nom": "Mollets assis à la machine (soléaire)",
-      "dosage": "4×8-10 lourd, descente en 3 s",
-      "consigne": "Le muscle n°1 contre la périostite.",
-      "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+seated+calf+raise+soleus"
-     },
-     {
-      "nom": "Mollets debout (smith ou machine), genou tendu",
-      "dosage": "3×8 lourd",
-      "consigne": "Gastrocnémien : la raideur du ressort.",
-      "video": "https://www.youtube.com/results?search_query=standing+calf+raise+smith+machine+runners"
-     },
-     {
-      "nom": "Finisher : mollet 1 pied isométrique contre la barre bloquée",
-      "dosage": "3×30 s/côté, poussée maximale",
-      "consigne": "L'isométrique lourde renforce le tendon et calme le tibia.",
+      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
+      "dosage": "4×20 s/côté, poussée maximale",
+      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
       "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
      },
      {
-      "nom": "Relevés de pointe lestés (tibial)",
-      "dosage": "3×15",
-      "consigne": "Devant du tibia.",
-      "video": "https://www.youtube.com/results?search_query=tibialis+raise+weighted"
+      "nom": "D. Trap bar deadlift",
+      "dosage": "5×5 lourd, 2'30 de récup",
+      "consigne": "La force de base, sans choc pour le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "E. Accessoire, 5 tours : Nordic excentrique + mollet 1 pied debout lesté",
+      "dosage": "5×4-5 (descente en 4-5 s) + 5×10-12/côté",
+      "consigne": "Ischios et mollet : la foulée et la périostite.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
+      "dosage": "3×8/côté + 3×10 + 3×6-8",
+      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
+      "dosage": "3×45 s + 3×10/côté",
+      "consigne": "Gainage, anti-rotation.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
+      "dosage": "3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
+      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
    }
@@ -737,175 +722,145 @@
    "1": {
     "titre": "Version légère",
     "duree": "45'",
-    "quand": "Tibias à 3 ou semaine allégée : 2 séries, pas de plyo",
+    "quand": "Tibias à 3 ou semaine allégée : 2 séries, sans ajouts coach ni plyo",
     "exercices": [
      {
-      "nom": "Échauffement des pieds (GOATA) : toe sit 3×30 s, short foot, toe yoga, marche talons/pointes",
-      "dosage": "10'",
-      "consigne": "Le pied est la base de la stabilité.",
-      "video": "https://www.youtube.com/results?search_query=GOATA+toe+sit+foot"
+      "nom": "Mobilité cheville + mobilité gros orteil",
+      "dosage": "2 séries · 12-20/jambe de chaque",
+      "consigne": "La séance de Sarah (Team Makou) : pieds, chevilles et hanches.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : step-up sur box haute, haltères",
-      "dosage": "2 séries · 3×8/côté",
-      "consigne": "Le fessier en montée.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+step+up+renforcement+trail"
+      "nom": "Planche latérale + clams avec élastique",
+      "dosage": "2 séries · 2×12/côté",
+      "consigne": "Moyen fessier : ta faiblesse.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : B-stance RDL au kettlebell",
-      "dosage": "2 séries · 3×10/côté",
-      "consigne": "Fessier et ischios, bassin stable.",
-      "video": "https://www.youtube.com/results?search_query=B+stance+RDL+kettlebell"
+      "nom": "Crab walk + monster walk à l'élastique",
+      "dosage": "2 séries · 2×12 pas de chaque",
+      "consigne": "Fessiers, genou qui ne rentre pas.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : step-down latéral lent (descente en 3 s)",
-      "dosage": "2 séries · 3×8/côté",
-      "consigne": "Genou dans l'axe : les descentes des Carros de Foc.",
-      "video": "https://www.youtube.com/results?search_query=lateral+step+down+knee+control"
-     },
-     {
-      "nom": "Hanches : abduction à la poulie, debout",
-      "dosage": "2 séries · 3×12-15/côté",
-      "consigne": "Moyen fessier : ta faiblesse, et ta bascule du bassin.",
-      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
-     },
-     {
-      "nom": "Hanches : Copenhague (levier court → long)",
-      "dosage": "2 séries · 3×20-30 s/côté",
-      "consigne": "Adducteurs : aine solide.",
-      "video": "https://www.youtube.com/results?search_query=copenhagen+plank+progression"
-     },
-     {
-      "nom": "Hanches : avions de hanche (sans support au niveau 2)",
-      "dosage": "2 séries · 3×5/côté, lent",
-      "consigne": "Contrôle du bassin sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=hip+airplane+exercise"
-     },
-     {
-      "nom": "Hanches : pont 1 jambe lesté",
-      "dosage": "2 séries · 3×10/côté, 2 s en haut",
+      "nom": "Pont fessier 1 jambe",
+      "dosage": "2 séries · 2×12/jambe",
       "consigne": "Fessier sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=single+leg+hip+thrust+weighted"
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Proprio : équilibre 1 pied sur coussin ou Bosu, avec lancers de balle, puis yeux fermés",
-      "dosage": "2 séries · 3×30 s/côté",
-      "consigne": "Une cheville qui ne tourne pas en trail.",
-      "video": "https://www.youtube.com/results?search_query=single+leg+balance+progression+runners"
+      "nom": "Mollet latéral isométrique (sur la pointe, genou fléchi)",
+      "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Isométrique : soulage et renforce le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Proprio : Y-balance (le pied libre touche devant, sur le côté, derrière)",
-      "dosage": "2 séries · 3×5 par direction et par côté",
-      "consigne": "Contrôle genou-hanche sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=Y+balance+exercise"
+      "nom": "Fente « hover » isométrique (genou arrière juste au-dessus du sol)",
+      "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Quadri et fessier sans choc.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Gainage : marche valise, kettlebell dans une main",
-      "dosage": "2 séries · 3×30 m/côté, lourd",
-      "consigne": "Le gainage latéral de la course.",
-      "video": "https://www.youtube.com/results?search_query=suitcase+carry+kettlebell"
+      "nom": "Charnière 1 jambe (hip hinge), gros orteil qui appuie sur un élastique",
+      "dosage": "2 séries · 2-3×8-12/jambe",
+      "consigne": "Fessier et ischio, avec la voûte du pied active.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Gainage : Pallof press à la poulie",
-      "dosage": "2 séries · 3×10/côté",
-      "consigne": "Le tronc qui ne tourne pas.",
-      "video": "https://www.youtube.com/results?search_query=pallof+press"
+      "nom": "Mollets lestés pieds nus, jambe tendue puis fléchie",
+      "dosage": "2 séries · 2-3×8-12/jambe de chaque",
+      "consigne": "Gastrocnémien et soléaire, pied qui travaille.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Mollets debout 1 pied, haltère en main",
-      "dosage": "2 séries · 3×10/côté",
-      "consigne": "Cheville solide sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=weighted+single+leg+calf+raise"
+      "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
+      "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Le pied, base de tout.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      }
     ]
    },
    "2": {
-    "titre": "Stabilité, hanches, proprio (coach)",
+    "titre": "Stabilité, hanches, proprio (Team Makou + coach)",
     "duree": "70'",
     "quand": "Le samedi",
     "exercices": [
      {
-      "nom": "Échauffement des pieds (GOATA) : toe sit 3×30 s, short foot, toe yoga, marche talons/pointes",
-      "dosage": "10'",
-      "consigne": "Le pied est la base de la stabilité.",
-      "video": "https://www.youtube.com/results?search_query=GOATA+toe+sit+foot"
+      "nom": "Mobilité cheville + mobilité gros orteil",
+      "dosage": "12-20/jambe de chaque",
+      "consigne": "La séance de Sarah (Team Makou) : pieds, chevilles et hanches.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : step-up sur box haute, haltères",
-      "dosage": "3×8/côté",
-      "consigne": "Le fessier en montée.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+step+up+renforcement+trail"
+      "nom": "Planche latérale + clams avec élastique",
+      "dosage": "2×12/côté",
+      "consigne": "Moyen fessier : ta faiblesse.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : B-stance RDL au kettlebell",
-      "dosage": "3×10/côté",
-      "consigne": "Fessier et ischios, bassin stable.",
-      "video": "https://www.youtube.com/results?search_query=B+stance+RDL+kettlebell"
+      "nom": "Crab walk + monster walk à l'élastique",
+      "dosage": "2×12 pas de chaque",
+      "consigne": "Fessiers, genou qui ne rentre pas.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
      },
      {
-      "nom": "Jambes : step-down latéral lent (descente en 3 s)",
+      "nom": "Pont fessier 1 jambe",
+      "dosage": "2×12/jambe",
+      "consigne": "Fessier sur une jambe.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Mollet latéral isométrique (sur la pointe, genou fléchi)",
+      "dosage": "Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Isométrique : soulage et renforce le tibia.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Fente « hover » isométrique (genou arrière juste au-dessus du sol)",
+      "dosage": "Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Quadri et fessier sans choc.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Charnière 1 jambe (hip hinge), gros orteil qui appuie sur un élastique",
+      "dosage": "2-3×8-12/jambe",
+      "consigne": "Fessier et ischio, avec la voûte du pied active.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Mollets lestés pieds nus, jambe tendue puis fléchie",
+      "dosage": "2-3×8-12/jambe de chaque",
+      "consigne": "Gastrocnémien et soléaire, pied qui travaille.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
+      "dosage": "Monter jusqu'à 2-3×45 s/jambe",
+      "consigne": "Le pied, base de tout.",
+      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+     },
+     {
+      "nom": "Ajout coach : abduction à la poulie debout + Copenhague",
+      "dosage": "3×12-15/côté + 3×20-30 s/côté",
+      "consigne": "Moyen fessier et adducteurs.",
+      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
+     },
+     {
+      "nom": "Ajout coach : step-down latéral lent (descente en 3 s)",
       "dosage": "3×8/côté",
       "consigne": "Genou dans l'axe : les descentes des Carros de Foc.",
       "video": "https://www.youtube.com/results?search_query=lateral+step+down+knee+control"
      },
      {
-      "nom": "Hanches : abduction à la poulie, debout",
-      "dosage": "3×12-15/côté",
-      "consigne": "Moyen fessier : ta faiblesse, et ta bascule du bassin.",
-      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
-     },
-     {
-      "nom": "Hanches : Copenhague (levier court → long)",
-      "dosage": "3×20-30 s/côté",
-      "consigne": "Adducteurs : aine solide.",
-      "video": "https://www.youtube.com/results?search_query=copenhagen+plank+progression"
-     },
-     {
-      "nom": "Hanches : avions de hanche (sans support au niveau 2)",
-      "dosage": "3×5/côté, lent",
-      "consigne": "Contrôle du bassin sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=hip+airplane+exercise"
-     },
-     {
-      "nom": "Hanches : pont 1 jambe lesté",
-      "dosage": "3×10/côté, 2 s en haut",
-      "consigne": "Fessier sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=single+leg+hip+thrust+weighted"
-     },
-     {
-      "nom": "Proprio : équilibre 1 pied sur coussin ou Bosu, avec lancers de balle, puis yeux fermés",
-      "dosage": "3×30 s/côté",
-      "consigne": "Une cheville qui ne tourne pas en trail.",
+      "nom": "Ajout coach : équilibre 1 pied sur Bosu avec lancers de balle, puis Y-balance",
+      "dosage": "3×30 s/côté + 3×5 par direction",
+      "consigne": "Proprioception : cheville qui ne tourne pas en trail.",
       "video": "https://www.youtube.com/results?search_query=single+leg+balance+progression+runners"
-     },
-     {
-      "nom": "Proprio : Y-balance (le pied libre touche devant, sur le côté, derrière)",
-      "dosage": "3×5 par direction et par côté",
-      "consigne": "Contrôle genou-hanche sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=Y+balance+exercise"
-     },
-     {
-      "nom": "Gainage : marche valise, kettlebell dans une main",
-      "dosage": "3×30 m/côté, lourd",
-      "consigne": "Le gainage latéral de la course.",
-      "video": "https://www.youtube.com/results?search_query=suitcase+carry+kettlebell"
-     },
-     {
-      "nom": "Gainage : Pallof press à la poulie",
-      "dosage": "3×10/côté",
-      "consigne": "Le tronc qui ne tourne pas.",
-      "video": "https://www.youtube.com/results?search_query=pallof+press"
-     },
-     {
-      "nom": "Mollets debout 1 pied, haltère en main",
-      "dosage": "3×10/côté",
-      "consigne": "Cheville solide sur une jambe.",
-      "video": "https://www.youtube.com/results?search_query=weighted+single+leg+calf+raise"
      },
      {
       "nom": "Plyo (quand tibias à 0 depuis 2 semaines, 25 mollets 1 pied et 10 sauts 1 pied sans douleur)",
       "dosage": "Pogos 2 pieds 3×20 → saut sur plyobox (redescends en marchant) 3×5 → saut 1 pied tenu 3×5/côté",
-      "consigne": "Avant les critères : remplace par mollet iso 3×30 s.",
+      "consigne": "Avant les critères : rien de plus, les isos font le travail.",
       "video": "https://www.youtube.com/results?search_query=Team+Makou+pliom%C3%A9trie+trail"
      }
     ]
