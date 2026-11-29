@@ -526,13 +526,13 @@
   "ordre": 10,
   "quotidien": false,
   "match": "salle a\\b|force lourde|^(?!.*pas de salle jambes)(?!.*pas rattrap)(?!.*salle b\\b).*jambes",
-  "niveau": "1",
+  "niveau": "2",
   "notes": "Charge : finis chaque série en pouvant en faire encore 2. Si la dernière série passe facilement, +2,5 kg la semaine suivante. Note tes charges. Version kiné (30/11) : 3 séries à 70 % des charges, sans Nordic. Ni la veille d'une séance dure, ni le jour du kiné.",
   "niveaux": {
    "1": {
     "titre": "Version kiné",
     "duree": "50'",
-    "quand": "Semaine du kiné (30/11) ou tibias à 3/10 : 3 séries à 70 %, sans Nordic",
+    "quand": "Période kiné (jusqu’au 3/12) et semaine allégée : 3 séries à 70 %, sans Nordic",
     "exercices": [
      {
       "nom": "Échauffement : vélo 5', monster walk élastique 2×10, pont 2×10, goblet squat léger 2×8",
@@ -650,15 +650,10 @@
     ]
    },
    "3": {
-    "titre": "Force lourde + sauts",
+    "titre": "Force lourde +",
     "duree": "65'",
-    "quand": "Tibias à 0 depuis 3 semaines",
+    "quand": "Quand le N2 passe facilement 2 semaines de suite, tibias verts. Pas de plyo en Salle A.",
     "exercices": [
-     {
-      "nom": "Sauts sur box",
-      "dosage": "3×5",
-      "consigne": "Après l’échauffement, réception douce, descends en marchant."
-     },
      {
       "nom": "Échauffement : vélo 5', monster walk élastique 2×10, pont 2×10, goblet squat léger 2×8",
       "dosage": "10'",
@@ -666,13 +661,13 @@
      },
      {
       "nom": "Trap bar deadlift (ou soulevé de terre à la barre)",
-      "dosage": "4×5 lourd, 2'30 de récup",
+      "dosage": "5×5 lourd, 2'30 de récup",
       "consigne": "La force de base de tout le bas du corps, sans aucun choc pour le tibia.",
       "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+trap+bar+deadlift+runners"
      },
      {
       "nom": "Bulgarian split squat, haltères",
-      "dosage": "4×6/côté, lourd",
+      "dosage": "5×6/côté, lourd",
       "consigne": "Fessier et quadri sur une jambe, comme en course.",
       "video": "https://www.youtube.com/results?search_query=Alfie+Manthorpe+bulgarian+split+squat+runners"
      },
@@ -684,7 +679,7 @@
      },
      {
       "nom": "Superset : RDL 1 jambe haltère + Nordic curl",
-      "dosage": "3×8/côté + 3×4-5 (descente en 4-5 s)",
+      "dosage": "3×8/côté + 3×4-5 (Nordic : descente en 6 s)",
       "consigne": "Ischios : le moteur de la foulée, et la protection quand on accélère.",
       "video": "https://www.youtube.com/results?search_query=Team+Makou+renforcement+ischios+trail"
      },
@@ -716,7 +711,19 @@
    }
   },
   "maj": "2026-11-29",
-  "majPar": "Claude"
+  "majPar": "Claude",
+  "programme": [
+   {
+    "du": "2026-11-29",
+    "au": "2026-12-03",
+    "niveau": "1"
+   },
+   {
+    "du": "2026-12-16",
+    "au": "2026-12-16",
+    "niveau": "1"
+   }
+  ]
  },
  "salle-b": {
   "nom": "Salle B : stabilité, hanches, proprio",

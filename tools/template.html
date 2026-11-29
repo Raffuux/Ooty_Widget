@@ -543,6 +543,7 @@ function renderDays(){
   $('days').querySelectorAll('button').forEach(b => b.onclick = () => go(b.dataset.d));
 }
 function renderDay(d){
+  RDATE = d ? d.date : sel;
   const card = $('daycard');
   if (!d){
     const first = DATA.days[0].date, last = DATA.days[DATA.days.length-1].date;
@@ -655,7 +656,15 @@ function routMatch(text){
   if (!text) return [];
   return routList().filter(r => { if (!r.match) return false; try { return new RegExp(r.match,'i').test(text); } catch(e){ return false; } });
 }
-const rchip = r => { const l = lvOf(r); return `<button type="button" class="rchip" data-r="${esc(r.id)}">${esc(r.nom)} <small>N${esc(r.niveau)}${l.duree ? ' · '+esc(l.duree) : ''}</small></button>`; };
+// Scheduled levels: r.programme = [{du, au?, niveau}] overrides r.niveau on those dates (last match wins)
+let RDATE = null;
+function levelOn(r, ds){
+  let k = String(r.niveau);
+  for (const p of (Array.isArray(r.programme) ? r.programme : [])) if (p && p.du && p.du <= ds && (!p.au || ds <= p.au) && (r.niveaux||{})[p.niveau]) k = String(p.niveau);
+  return k;
+}
+const progTxt = r => (Array.isArray(r.programme) ? r.programme : []).map(p => `N${esc(p.niveau)} ${p.au && p.au !== p.du ? 'du ' + fmtShort(p.du) + ' au ' + fmtShort(p.au) : (p.au ? 'le ' + fmtShort(p.du) : 'dès le ' + fmtShort(p.du))}`).join(' · ');
+const rchip = r => { const k = levelOn(r, RDATE || iso(new Date())), l = lvOf(r, k); return `<button type="button" class="rchip" data-r="${esc(r.id)}" data-l="${esc(k)}">${esc(r.nom)} <small>N${esc(k)}${l.duree ? ' · '+esc(l.duree) : ''}</small></button>`; };
 
 function sheetOpen(html){
   $('sheet-in').innerHTML = html;
@@ -668,11 +677,12 @@ $('sheet').addEventListener('click', e => { if (e.target === $('sheet')) sheetCl
 
 function openRoutine(id, k){
   const r = routList().find(x => x.id === id); if (!r) return;
-  k = k || r.niveau;
-  const l = lvOf(r, k), cur = String(k) === String(r.niveau);
+  const nowK = levelOn(r, iso(new Date()));
+  k = k || nowK;
+  const l = lvOf(r, k), cur = String(k) === nowK;
   const items = (l.exercices||[]).map(x => ({name:x.nom, dose:x.dosage, how:x.consigne, url:x.video, vid:true}));
   const keys = lvKeys(r);
-  const others = keys.filter(x => x !== String(k)).map(x => `<button type="button" class="linkbtn" data-r="${esc(id)}" data-l="${esc(x)}">Voir le niveau ${esc(x)}${x===String(r.niveau)?' (actuel)':''}</button>`).join(' · ');
+  const others = keys.filter(x => x !== String(k)).map(x => `<button type="button" class="linkbtn" data-r="${esc(id)}" data-l="${esc(x)}">Voir le niveau ${esc(x)}${x===nowK?' (actuel)':''}</button>`).join(' · ');
   const easy = cur && String(k) !== keys[0] ? lvOf(r, keys[0]) : null;
   sheetOpen(`<div class="eyebrow">${esc(r.famille||'')}</div>
     <h2 id="sheet-title">${esc(r.nom)}</h2>
@@ -685,6 +695,7 @@ function openRoutine(id, k){
     <div class="acts">${DB ? `<button type="button" class="btn" data-edit="${esc(id)}" data-l="${esc(k)}">Modifier</button>` : ''}<button type="button" class="btn primary" data-close>Fermer</button></div>`);
 }
 function openDayPreview(ds){
+  RDATE = ds;
   const d = byDate[ds];
   if (!d) return;
   const t = d.type || 'Repos course', rest = /^Repos/.test(t);
@@ -906,6 +917,7 @@ function renderWk(){
     const d = byDate[x], dt = parseIso(x);
     if (!d) return `<li class="t-Repos"><div class="wd"><span>${JOURS[dt.getDay()]}</span><b>${dt.getDate()}</b></div><div class="wb"><span class="empty">Hors plan</span></div></li>`;
     const t = d.type || 'Repos course', rest = /^Repos/.test(t);
+    RDATE = x;
     const chips = [];
     if (d.event) chips.push(`<span class="rchip ev">${esc(d.event)}</span>`);
     if (d.kick && !isRestText(d.kick)) chips.push(`<button type="button" class="rchip plain" data-c="${x}">${/kick|boxe/i.test(d.kick) ? '🥊 ' : ''}${esc(d.kick)}</button>`);
@@ -940,9 +952,9 @@ function renderExos(){
   if (EDIT) return renderEditor();
   const list = routList();
   const fams = [...new Set([...FAMILLES.filter(f => list.some(r => r.famille === f)), ...list.map(r => r.famille || 'Autre')])];
-  $('exos').innerHTML = (list.length ? fams.map(f => `<section><h3>${esc(f)}</h3><div class="card rl">${list.filter(r => (r.famille||'Autre') === f).map(r => { const l = lvOf(r); return `<div class="it"><div><div class="nm">${esc(r.nom)}${r.quotidien ? ' <span class="chip" style="font-size:13px;padding:0 8px">tous les jours</span>' : ''}</div>
+  $('exos').innerHTML = (list.length ? fams.map(f => `<section><h3>${esc(f)}</h3><div class="card rl">${list.filter(r => (r.famille||'Autre') === f).map(r => { const nk = levelOn(r, iso(new Date())), l = lvOf(r, nk); return `<div class="it"><div><div class="nm">${esc(r.nom)}${r.quotidien ? ' <span class="chip" style="font-size:13px;padding:0 8px">tous les jours</span>' : ''}</div>
       <div class="sub">${esc(l.titre||'')}${l.duree ? ' · '+esc(l.duree) : ''}</div>
-      <div class="ladder">${lvKeys(r).map(k => `<span class="${k===String(r.niveau)?'on':(Number(k)<Number(r.niveau)?'past':'')}" title="${esc(lvOf(r,k).quand||'')}">N${esc(k)} ${esc(lvOf(r,k).titre||'')}</span>`).join('')}</div></div>
+      <div class="ladder">${lvKeys(r).map(k => `<span class="${k===nk?'on':(Number(k)<Number(nk)?'past':'')}" title="${esc(lvOf(r,k).quand||'')}">N${esc(k)} ${esc(lvOf(r,k).titre||'')}</span>`).join('')}</div>${progTxt(r) ? `<div class="sub" style="font-size:12px;margin-top:3px">Programmé : ${progTxt(r)}</div>` : ''}</div>
       <div class="bt"><button type="button" class="btn" data-r="${esc(r.id)}">Aperçu</button>${canEdit() ? `<button type="button" class="btn" data-edit="${esc(r.id)}">Modifier</button>` : ''}</div></div>`; }).join('')}</div></section>`).join('')
     : '<p class="empty">Aucune routine pour l\'instant.</p>')
     + (canEdit() ? `<div><button type="button" class="btn primary" id="newr">+ Nouvelle routine</button></div>` : '');
@@ -970,7 +982,7 @@ function renderEditor(){
     <label class="ck" style="align-self:end;padding-bottom:8px"><input type="checkbox" data-f="quotidien"${r.quotidien?' checked':''}> Tous les jours (le soir)</label></div>
     <h4>Niveaux</h4>
     <div class="lvtabs">${keys.map(k => `<button type="button" class="btn" data-lv="${esc(k)}" aria-pressed="${k===e.lv}">N${esc(k)}${k===String(r.niveau)?' ✓':''}</button>`).join('')}${keys.length < 5 ? `<button type="button" class="btn" data-addlv>+ Niveau</button>` : ''}</div>
-    <div class="lvline" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:15px">${String(r.niveau)===e.lv ? `<span class="lvb">C'est ton niveau actuel</span>` : `<button type="button" class="btn primary" data-setlv>Passer au niveau ${esc(e.lv)}</button>`}${keys.length > 1 ? `<button type="button" class="linkbtn" data-dellv style="color:var(--dure)">Supprimer ce niveau</button>` : ''}</div>
+    <div class="lvline" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:15px">${String(r.niveau)===e.lv ? `<span class="lvb">Niveau par défaut</span>` : `<button type="button" class="btn primary" data-setlv>Passer au niveau ${esc(e.lv)}</button>`}${progTxt(r) ? `<span class="state">Programmé : ${progTxt(r)}</span>` : ''}${keys.length > 1 ? `<button type="button" class="linkbtn" data-dellv style="color:var(--dure)">Supprimer ce niveau</button>` : ''}</div>
     <div class="g2"><label>Titre du niveau ${inp('lv.titre', l.titre, 'Ex. : Tenir et contrôler')}</label><label>Durée ${inp('lv.duree', l.duree, "Ex. : 12'")}</label></div>
     <label>Quand le faire ${inp('lv.quand', l.quand, 'Ex. : semaine 2, si tibias ≤ 2')}</label>
     <h4>Exercices du niveau ${esc(e.lv)}</h4>
