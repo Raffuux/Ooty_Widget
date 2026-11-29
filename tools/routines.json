@@ -527,7 +527,7 @@
   "quotidien": false,
   "match": "salle a\\b|force lourde|^(?!.*pas de salle jambes)(?!.*pas rattrap)(?!.*salle b\\b).*jambes",
   "niveau": "2",
-  "notes": "Principe Alfie : tout en supersets, 2 séries (3 dès le N2), environ 6 reps avec une charge que tu pourrais soulever 8-10 fois. Jamais à l'échec. Le but : être plus fort, pas courbaturé, et courir normalement le lendemain. +2,5 kg quand c'est facile. Note tes charges. Version kiné : 2 séries à 70 %, sans Copenhague. À éviter pour toi : soulevé de terre classique lourd (dos) → RDL ou trap bar. Squat complet très lourd → demi-squat. Séries à l'échec, gros excentriques et séances type bodybuilding : trop de courbatures pour courir. Sauts, CMJ, box jumps et burpees : pas avant les critères plyo (tibia).",
+  "notes": "Principe Alfie (séance complète : https://www.youtube.com/watch?v=eFhSXaEqsNE) : tout en supersets, 2 séries (3 dès le N2), environ 6 reps avec une charge que tu pourrais soulever 8-10 fois. Jamais à l'échec. Le but : être plus fort, pas courbaturé, et courir normalement le lendemain. +2,5 kg quand c'est facile. Note tes charges. Version kiné : 2 séries à 70 %, sans Copenhague. À éviter pour toi : soulevé de terre classique lourd (dos) → RDL ou trap bar. Squat complet très lourd → demi-squat. Séries à l'échec, gros excentriques et séances type bodybuilding : trop de courbatures pour courir. Sauts, CMJ, box jumps et burpees : pas avant les critères plyo (tibia).",
   "niveaux": {
    "1": {
     "titre": "Version kiné",
@@ -538,43 +538,43 @@
       "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
       "dosage": "10 + 10 + 30 s",
       "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=dead+bug+exercise+hold"
      },
      {
       "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
       "dosage": "2 séries à 70 % · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
       "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+hold+smith+machine"
      },
      {
       "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
       "dosage": "2 séries à 70 % · 6 reps + 15",
       "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=half+squat+barbell+runners"
      },
      {
       "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
       "dosage": "2 séries à 70 % · 6 reps + 8-10, descente en 3 s",
       "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=romanian+deadlift+form+runners"
      },
      {
       "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
       "dosage": "2 séries à 70 % · 8-10/côté + 6-8/côté",
       "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=bulgarian+split+squat+contralateral+dumbbell"
      },
      {
       "nom": "SS5 : crunch lesté (sans Copenhague en version kiné)",
       "dosage": "2 séries à 70 % · 10-12",
       "consigne": "Gainage et adducteurs : un genou plus stable.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=copenhagen+plank+progression"
      },
      {
       "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
       "dosage": "2 séries à 70 % · 20-25 s/côté + 8/côté",
       "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+hamstring+heel+into+bench"
      },
      {
       "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
@@ -593,43 +593,43 @@
       "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
       "dosage": "10 + 10 + 30 s",
       "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=dead+bug+exercise+hold"
      },
      {
       "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
       "dosage": "3 séries · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
       "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+hold+smith+machine"
      },
      {
       "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
       "dosage": "3 séries · 6 reps + 15",
       "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=half+squat+barbell+runners"
      },
      {
       "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
       "dosage": "3 séries · 6 reps + 8-10, descente en 3 s",
       "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=romanian+deadlift+form+runners"
      },
      {
       "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
       "dosage": "3 séries · 8-10/côté + 6-8/côté",
       "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=bulgarian+split+squat+contralateral+dumbbell"
      },
      {
       "nom": "SS5 : crunch lesté + Copenhague",
       "dosage": "3 séries · 10-12 + 20-30 s/côté",
       "consigne": "Gainage et adducteurs : un genou plus stable.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=copenhagen+plank+progression"
      },
      {
       "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
       "dosage": "3 séries · 20-25 s/côté + 8/côté",
       "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+hamstring+heel+into+bench"
      },
      {
       "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
@@ -648,43 +648,43 @@
       "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
       "dosage": "10 + 10 + 30 s",
       "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=dead+bug+exercise+hold"
      },
      {
       "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
       "dosage": "3 séries · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
       "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+hold+smith+machine"
      },
      {
       "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
       "dosage": "4 séries · 6 reps + 15",
       "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=half+squat+barbell+runners"
      },
      {
       "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
       "dosage": "4 séries · 6 reps + 8-10, descente en 3 s",
       "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=romanian+deadlift+form+runners"
      },
      {
       "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
       "dosage": "3 séries · 8-10/côté + 6-8/côté",
       "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=bulgarian+split+squat+contralateral+dumbbell"
      },
      {
       "nom": "SS5 : crunch lesté + Copenhague",
       "dosage": "3 séries · 10-12 + 20-30 s/côté",
       "consigne": "Gainage et adducteurs : un genou plus stable.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=copenhagen+plank+progression"
      },
      {
       "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
       "dosage": "3 séries · 20-25 s/côté + 8/côté",
       "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
-      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
+      "video": "https://www.youtube.com/results?search_query=isometric+hamstring+heel+into+bench"
      },
      {
       "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
@@ -727,56 +727,56 @@
      {
       "nom": "Mobilité cheville + mobilité gros orteil",
       "dosage": "2 séries · 12-20/jambe de chaque",
-      "consigne": "La séance de Sarah (Team Makou) : pieds, chevilles et hanches.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "consigne": "La séance de Sarah (Team Makou, vidéo complète : https://www.youtube.com/watch?v=VPu3Crl7GGg) : pieds, chevilles et hanches.",
+      "video": "https://www.youtube.com/results?search_query=big+toe+mobility+ankle+mobility+runners"
      },
      {
       "nom": "Planche latérale + clams avec élastique",
       "dosage": "2 séries · 2×12/côté",
       "consigne": "Moyen fessier : ta faiblesse.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=banded+side+plank+clam"
      },
      {
       "nom": "Crab walk + monster walk à l'élastique",
       "dosage": "2 séries · 2×12 pas de chaque",
       "consigne": "Fessiers, genou qui ne rentre pas.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=crab+walk+monster+walk+band"
      },
      {
       "nom": "Pont fessier 1 jambe",
       "dosage": "2 séries · 2×12/jambe",
       "consigne": "Fessier sur une jambe.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=single+leg+glute+bridge"
      },
      {
       "nom": "Mollet latéral isométrique (sur la pointe, genou fléchi)",
       "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Isométrique : soulage et renforce le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+bent+knee+hold+runners"
      },
      {
       "nom": "Fente « hover » isométrique (genou arrière juste au-dessus du sol)",
       "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Quadri et fessier sans choc.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=hover+lunge+isometric+hold"
      },
      {
       "nom": "Charnière 1 jambe (hip hinge), gros orteil qui appuie sur un élastique",
       "dosage": "2 séries · 2-3×8-12/jambe",
       "consigne": "Fessier et ischio, avec la voûte du pied active.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=big+toe+band+press+single+leg+hip+hinge"
      },
      {
       "nom": "Mollets lestés pieds nus, jambe tendue puis fléchie",
       "dosage": "2 séries · 2-3×8-12/jambe de chaque",
       "consigne": "Gastrocnémien et soléaire, pied qui travaille.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=barefoot+weighted+calf+raise+straight+and+bent+knee"
      },
      {
       "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
       "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Le pied, base de tout.",
-      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
+      "video": "https://www.youtube.com/results?search_query=foot+bridge+exercise+short+foot+weighted"
      }
     ]
    },
@@ -788,56 +788,56 @@
      {
       "nom": "Mobilité cheville + mobilité gros orteil",
       "dosage": "12-20/jambe de chaque",
-      "consigne": "La séance de Sarah (Team Makou) : pieds, chevilles et hanches.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "consigne": "La séance de Sarah (Team Makou, vidéo complète : https://www.youtube.com/watch?v=VPu3Crl7GGg) : pieds, chevilles et hanches.",
+      "video": "https://www.youtube.com/results?search_query=big+toe+mobility+ankle+mobility+runners"
      },
      {
       "nom": "Planche latérale + clams avec élastique",
       "dosage": "2×12/côté",
       "consigne": "Moyen fessier : ta faiblesse.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=banded+side+plank+clam"
      },
      {
       "nom": "Crab walk + monster walk à l'élastique",
       "dosage": "2×12 pas de chaque",
       "consigne": "Fessiers, genou qui ne rentre pas.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=crab+walk+monster+walk+band"
      },
      {
       "nom": "Pont fessier 1 jambe",
       "dosage": "2×12/jambe",
       "consigne": "Fessier sur une jambe.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=single+leg+glute+bridge"
      },
      {
       "nom": "Mollet latéral isométrique (sur la pointe, genou fléchi)",
       "dosage": "Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Isométrique : soulage et renforce le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+bent+knee+hold+runners"
      },
      {
       "nom": "Fente « hover » isométrique (genou arrière juste au-dessus du sol)",
       "dosage": "Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Quadri et fessier sans choc.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=hover+lunge+isometric+hold"
      },
      {
       "nom": "Charnière 1 jambe (hip hinge), gros orteil qui appuie sur un élastique",
       "dosage": "2-3×8-12/jambe",
       "consigne": "Fessier et ischio, avec la voûte du pied active.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=big+toe+band+press+single+leg+hip+hinge"
      },
      {
       "nom": "Mollets lestés pieds nus, jambe tendue puis fléchie",
       "dosage": "2-3×8-12/jambe de chaque",
       "consigne": "Gastrocnémien et soléaire, pied qui travaille.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=barefoot+weighted+calf+raise+straight+and+bent+knee"
      },
      {
       "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
       "dosage": "Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Le pied, base de tout.",
-      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
+      "video": "https://www.youtube.com/results?search_query=foot+bridge+exercise+short+foot+weighted"
      },
      {
       "nom": "Ajout coach : avions de hanche + marche valise (kettlebell dans une main)",
