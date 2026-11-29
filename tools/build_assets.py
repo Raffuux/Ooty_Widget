@@ -30,7 +30,7 @@ with open(os.path.join(ASSETS, 'plan.json'), 'w') as f:
     json.dump({'updated': today, 'days': days}, f, ensure_ascii=False, separators=(',', ':'))
 
 # index.html: the dashboard page with the raw tabs embedded
-sheets = {n: [[cell(v) for v in r] for r in wb[n].iter_rows(values_only=True)]
+sheets = {n: [[(c.hyperlink.target if c.hyperlink is not None and str(c.hyperlink.target or '').startswith('https://') else cell(c.value)) for c in r] for r in wb[n].iter_rows()]
           for n in ['Coach', 'Saison', 'Calendrier', 'Séances', 'Mobilité', 'Vacances & imprévus', 'Tests'] if n in wb.sheetnames}
 data = json.dumps({'sheets': sheets, 'source': 'Planning_Ooty_2027.xlsx', 'updated': today}, ensure_ascii=False, separators=(',', ':'))
 tpl = open(os.path.join(ROOT, 'tools', 'template.html')).read()

@@ -415,7 +415,7 @@ function parseSheets(sheets, source, updated){
     if (single && next && !next.slice(1).every(empty)) { cs = {title:r[0], items:[], notes:[]}; coach.sections.push(cs); return; }
     if (single) { (cs ? cs.notes : coach.intro).push(r[0]); return; }
     if (cs && !cs.header && (r[0]==='Quoi' || r[0]==='Jour' || r[0]==='Période')) { cs.header = r; return; }
-    if (cs) cs.items.push(r.slice(0,3));
+    if (cs) cs.items.push(r.slice(0,4));
   });
   // Tests: the row starting with 'Test' is the header, the rows below are results
   const trows = (sheets['Tests']||[]).filter(r => r && !r.every(empty));
@@ -457,7 +457,7 @@ function findLib(text, field){
 }
 function exList(sec){
   if (!sec || !sec.items.length) return '';
-  return `<ol class="ex">${sec.items.map(i => `<li><span class="nm">${esc(i.name)}</span>${empty(i.dose)?'':`<span class="ds">${esc(i.dose)}</span>`}<span class="hw">${esc(i.how)}${i.vid ? ` <a class="vid" href="https://www.youtube.com/results?search_query=${encodeURIComponent(i.name)}" target="_blank" rel="noopener">Vidéo</a>` : ''}</span></li>`).join('')}</ol>`;
+  return `<ol class="ex">${sec.items.map(i => `<li><span class="nm">${esc(i.name)}</span>${empty(i.dose)?'':`<span class="ds">${esc(i.dose)}</span>`}<span class="hw">${esc(i.how)}${isUrl(i.url) ? vidLink(i.url) : (i.vid ? vidLink('https://www.youtube.com/results?search_query=' + encodeURIComponent(i.name)) : '')}</span></li>`).join('')}</ol>`;
 }
 const coachSec = re => ((DATA.coach && DATA.coach.sections) || []).find(s => re.test(s.title));
 function coachBlocks(text){
@@ -466,7 +466,7 @@ function coachBlocks(text){
   for (const key of ['soir a','soir b','salle a','salle b']) {
     if (!new RegExp('\\b' + key + '\\b','i').test(text)) continue;
     const sec = coachSec(new RegExp('^' + key + '\\b','i')); if (!sec) continue;
-    out += `<details class="how"><summary>${esc(sec.title)} : les exercices</summary><div class="body">${exList({items: sec.items.map(i => ({name:i[0], dose:i[1], how:i[2]}))})}${sec.notes.map(n => `<p class="rule">${esc(n)}</p>`).join('')}</div></details>`;
+    out += `<details class="how"><summary>${esc(sec.title)} : les exercices</summary><div class="body">${exList({items: sec.items.map(i => ({name:i[0], dose:i[1], how:i[2], url:i[3]}))})}${sec.notes.map(n => `<p class="rule">${esc(n)}</p>`).join('')}</div></details>`;
   }
   return out;
 }
@@ -508,6 +508,8 @@ function howBlock(text, field){
     <div class="body">${extra || `<p>${esc(s.how)}</p>`}${s.why ? `<p class="why">Pourquoi : ${esc(s.why)}</p>` : ''}${extra && DATA.mob.rules ? `<p class="rule">${esc(DATA.mob.rules)}</p>` : ''}</div></details>`;
   }).join('');
 }
+const isUrl = v => typeof v === 'string' && /^https:\/\//.test(v);
+const vidLink = u => isUrl(u) ? ` <a class="vid" href="${esc(u)}" target="_blank" rel="noopener">Vidéo</a>` : '';
 const isRestText = t => !t || /^repos/i.test(t);
 const firstSaturday = ds => { const d = parseIso(ds); return d.getDay()===6 && d.getDate()<=7; };
 
@@ -604,8 +606,9 @@ function renderCoach(){
   $('coach-intro').textContent = c.intro.join(' ');
   $('coach').innerHTML = secs.map(s => {
     const two = s.items.every(i => empty(i[2]));
-    const rows = s.items.map(i => `<tr><th scope="row">${esc(i[0])}</th><td>${esc(i[1] ?? '')}</td>${two ? '' : `<td>${esc(i[2] ?? '')}</td>`}</tr>`).join('');
-    const head = s.header ? `<thead><tr>${s.header.slice(0, two ? 2 : 3).map(h => `<th scope="col">${esc(h ?? '')}</th>`).join('')}</tr></thead>` : '';
+    const vids = s.items.some(i => isUrl(i[3]));
+    const rows = s.items.map(i => `<tr><th scope="row">${esc(i[0])}</th><td>${esc(i[1] ?? '')}</td>${two ? '' : `<td>${esc(i[2] ?? '')}</td>`}${vids ? `<td>${vidLink(i[3])}</td>` : ''}</tr>`).join('');
+    const head = s.header ? `<thead><tr>${s.header.slice(0, two ? 2 : 3).map(h => `<th scope="col">${esc(h ?? '')}</th>`).join('')}${vids ? '<th scope="col">Vidéo</th>' : ''}</tr></thead>` : '';
     return `<details ${/semaine type/i.test(s.title) ? 'open' : ''}><summary>${esc(s.title)}</summary><div class="tbl"><table>${head}<tbody>${rows}</tbody></table></div>${s.notes.map(n => `<p>${esc(n)}</p>`).join('')}</details>`;
   }).join('');
 }
@@ -667,7 +670,7 @@ function openRoutine(id, k){
   const r = routList().find(x => x.id === id); if (!r) return;
   k = k || r.niveau;
   const l = lvOf(r, k), cur = String(k) === String(r.niveau);
-  const items = (l.exercices||[]).map(x => ({name:x.nom, dose:x.dosage, how:x.consigne, vid:true}));
+  const items = (l.exercices||[]).map(x => ({name:x.nom, dose:x.dosage, how:x.consigne, url:x.video, vid:true}));
   const keys = lvKeys(r);
   const others = keys.filter(x => x !== String(k)).map(x => `<button type="button" class="linkbtn" data-r="${esc(id)}" data-l="${esc(x)}">Voir le niveau ${esc(x)}${x===String(r.niveau)?' (actuel)':''}</button>`).join(' · ');
   const easy = cur && String(k) !== keys[0] ? lvOf(r, keys[0]) : null;
