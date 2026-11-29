@@ -37,6 +37,28 @@ header{display:flex;flex-direction:column;gap:6px}
 header h1{font-size:44px;font-weight:700;text-transform:capitalize}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:15px}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-family:var(--f-display);font-weight:600;font-size:15px;letter-spacing:.03em;background:var(--accent-soft);color:var(--accent)}
+.goal{padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.g-top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.g-name{font-family:var(--f-display);font-weight:700;font-size:24px;line-height:1.1}
+.g-date{font-size:14px;color:var(--muted)}
+.g-j{text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.g-j b{font-family:var(--f-display);font-size:40px;line-height:1;font-weight:700;color:var(--course)}
+.g-j span{font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.04em;color:var(--muted)}
+.g-bar{display:flex;gap:3px;height:8px}
+.g-bar i{display:block;border-radius:3px;background:var(--line);min-width:6px}
+.g-bar i.past{background:var(--accent);opacity:.45}
+.g-bar i.now{background:var(--accent)}
+.g-bar i.race{background:var(--course);flex:0 0 8px}
+ol.g-bl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+ol.g-bl li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:6px 10px;border-radius:8px;font-size:15px}
+ol.g-bl li .n{font-weight:600}
+ol.g-bl li .s{grid-column:1;font-size:13px;color:var(--muted)}
+ol.g-bl li .d{grid-row:1;grid-column:2;font-family:var(--f-mono);font-size:12px;color:var(--muted);white-space:nowrap;padding-top:2px}
+ol.g-bl li.past{opacity:.5}
+ol.g-bl li.now{background:var(--accent-soft)}
+ol.g-bl li.now .n{color:var(--accent)}
+ol.g-bl li.race .n{color:var(--course);font-family:var(--f-display);letter-spacing:.03em}
+.g-next{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;display:flex;flex-direction:column;gap:2px}
 .countdowns{display:flex;flex-wrap:wrap;gap:8px}
 .cd{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 .cd b{font-family:var(--f-display);font-size:26px;font-weight:700;color:var(--course)}
@@ -263,7 +285,8 @@ a.vid{font-size:13px;color:var(--accent);font-weight:600}
     <div class="meta" id="hdr-meta"></div>
   </header>
 
-  <div class="countdowns" id="countdowns"></div>
+  <section class="card goal" id="goal" hidden aria-label="Compte à rebours"></section>
+  <div class="countdowns" id="countdowns" hidden></div>
 
   <div class="weeknav">
     <button class="btn" id="prev" type="button" aria-label="Jour précédent">‹ Veille</button>
@@ -521,15 +544,51 @@ function renderHeader(d){
   $('hdr-date').textContent = fmtLong(sel);
   $('hdr-meta').innerHTML = d ? `<span class="chip">Semaine ${esc(d.sem)}</span><span class="chip">${esc(d.phase)}</span>` : '';
 }
+const BLOCKDEF = [
+  {re:/base a[ée]robie/i, name:'Base aérobie + renfo', sub:'Tibias à 0, base aérobie, force'},
+  {re:/pekoe/i, name:'Pekoe', sub:'Time on feet'},
+  {re:/surf|bangkok/i, name:'Surf + Bangkok', sub:'Entretien'},
+  {re:/chine/i, name:'Chine', sub:'Seuil puis vitesse progressive'},
+  {re:/voyage solo/i, name:'Voyage solo', sub:'1re semaine de prépa 5 km'},
+];
+const KOCHI_DEF = {name:'Kochi', sub:'Prépa 5 km + affûtage'};
+const dayDiff = (a,b) => Math.round((parseIso(b)-parseIso(a))/864e5);
+const fmtGd = s => parseIso(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}).replace(".","");
 function renderCountdowns(){
-  const today = iso(new Date());
-  const all = DATA.days.filter(d => d.type==='COURSE' && d.date >= today);
-  const races = all.length > 1 ? [all[0], all[all.length-1]] : all; // next race + the season goal
-  $('countdowns').innerHTML = races.map(r => {
-    const n = Math.round((parseIso(r.date)-parseIso(today))/864e5);
-    const name = r.event || String(r.course).replace(/^COURSE\s*:\s*/i,'').split(',')[0];
-    return `<div class="cd"><b class="mono">${n===0 ? 'Jour J' : 'J-'+n}</b><strong>${esc(name)}</strong><span>${parseIso(r.date).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}</span></div>`;
-  }).join('');
+  const el = $('goal'), today = iso(new Date());
+  const race = DATA.days.find(d => /5\s*km\s*kochi/i.test(d.event||'')) || DATA.days.filter(d => d.type==='COURSE' && d.date >= today).pop();
+  if (!race || race.date < today) { el.hidden = true; return; }
+  const bl = []; let cur = null;
+  for (const d of DATA.days) {
+    if (d.date >= race.date) break;
+    const def = BLOCKDEF.find(b => b.re.test(d.phase||''));
+    if (!def && !bl.length) continue;
+    const b = def || KOCHI_DEF;
+    if (cur && cur.def === b) cur.end = d.date; else { cur = {def:b, start:d.date, end:d.date}; bl.push(cur); }
+  }
+  const start = bl.length ? bl[0].start : today;
+  const J = dayDiff(today, race.date);
+  const total = Math.max(1, Math.ceil((dayDiff(start, race.date)+1)/7));
+  const wk = Math.min(total, Math.max(1, Math.floor(dayDiff(start, today)/7)+1));
+  let nowI = bl.findIndex(b => b.start <= today && today <= b.end);
+  if (nowI < 0) nowI = bl.findIndex(b => b.start > today);
+  const st = i => i < nowI ? 'past' : i === nowI ? 'now' : '';
+  const rname = String(race.event || race.course).replace(/\(.*?\)/g,'').trim();
+  const fmtD = b => b.start === b.end ? fmtGd(b.start) : fmtGd(b.start)+' → '+fmtGd(b.end);
+  // later goals, read from the Saison sheet
+  const S = DATA.saison; let next = [];
+  if (S) {
+    const ci = S.header.findIndex(h => /course|év[ée]nement/i.test(h||'') && /év|event/i.test(h||''));
+    const col = ci >= 0 ? ci : S.header.length-1;
+    next = S.rows.map(r => String(r[col] ?? '')).filter(t => /10\s*km|carros/i.test(t) && !/kochi/i.test(t)).map(t => t.replace(/\(.*?\)/g,'').replace(/\s+,/g,',').trim());
+  }
+  el.hidden = false;
+  el.innerHTML = `<div class="g-top"><div><div class="eyebrow">Objectif</div><div class="g-name">${esc(rname)}</div><div class="g-date">${esc(parseIso(race.date).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}))}</div></div>
+    <div class="g-j"><b class="mono">${J===0 ? 'Jour J' : 'J-'+J}</b><span>semaine ${wk}/${total}</span></div></div>
+    <div class="g-bar" aria-hidden="true">${bl.map((b,i) => `<i class="${st(i)}" style="flex:${dayDiff(b.start,b.end)+1} 1 0"></i>`).join('')}<i class="race"></i></div>
+    <ol class="g-bl">${bl.map((b,i) => `<li class="${st(i)}"${i===nowI && b.start<=today ? ' aria-current="step"' : ''}><span class="n">${esc(b.def.name)}</span><span class="d">${esc(fmtD(b))}</span><span class="s">${esc(b.def.sub)}${i===nowI ? (b.start<=today ? ' · en cours' : ' · commence le '+esc(fmtGd(b.start))) : ''}</span></li>`).join('')}
+      <li class="race"><span class="n">${esc(rname)}</span><span class="d">${esc(fmtGd(race.date))}</span></li></ol>
+    ${next.length ? `<div class="g-next"><span>Ensuite</span>${next.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}`;
 }
 function weekDates(s){ const d = parseIso(s); const off = (d.getDay()+6)%7; return [...Array(7)].map((_,i) => addDays(s, i-off)); }
 function renderDays(){
