@@ -532,7 +532,7 @@
    "1": {
     "titre": "Version kiné",
     "duree": "45'",
-    "quand": "Période kiné (jusqu’au 3/12) et semaine allégée : 2 séries à 70 %, sans Copenhague",
+    "quand": "Période kiné et semaine allégée : 2 séries à 70 %, sans Copenhague",
     "exercices": [
      {
       "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
@@ -571,9 +571,9 @@
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
-      "dosage": "2 séries à 70 % · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
-      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
+      "dosage": "2 séries à 70 % · 20-25 s/côté + 8/côté",
+      "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
@@ -626,9 +626,9 @@
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
-      "dosage": "3 séries · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
-      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
+      "dosage": "3 séries · 20-25 s/côté + 8/côté",
+      "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
@@ -681,9 +681,9 @@
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
-      "dosage": "3 séries · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
-      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + montée de genou à la poulie basse (sangle à la cheville)",
+      "dosage": "3 séries · 20-25 s/côté + 8/côté",
+      "consigne": "Ischios forts sans courbatures. Fléchisseur de hanche : un genou qui remonte vite, la relance et les montées.",
       "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
@@ -776,7 +776,7 @@
       "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
       "dosage": "2 séries · Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Le pied, base de tout.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
      }
     ]
    },
@@ -837,37 +837,43 @@
       "nom": "Foot bridge lesté (voûte qui monte, orteils au sol)",
       "dosage": "Monter jusqu'à 2-3×45 s/jambe",
       "consigne": "Le pied, base de tout.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
      },
      {
-      "nom": "Ajout coach : abduction à la poulie debout + Copenhague",
-      "dosage": "3×12-15/côté + 3×20-30 s/côté",
-      "consigne": "Moyen fessier et adducteurs.",
-      "video": "https://www.youtube.com/results?search_query=standing+cable+hip+abduction"
+      "nom": "Ajout coach : avions de hanche + marche valise (kettlebell dans une main)",
+      "dosage": "3×5/côté, lent + 3×30 m/côté, lourd",
+      "consigne": "Contrôle du bassin sur une jambe, gainage latéral. (L'abduction et la Copenhague sont déjà dans la Salle A.)",
+      "video": "https://www.youtube.com/results?search_query=hip+airplane+exercise"
      },
      {
       "nom": "Ajout coach : step-down latéral lent (descente en 3 s)",
       "dosage": "3×8/côté",
       "consigne": "Genou dans l'axe : les descentes des Carros de Foc.",
-      "video": "https://www.youtube.com/results?search_query=lateral+step+down+knee+control"
+      "video": "https://www.youtube.com/results?search_query=single+leg+balance+progression+runners"
      },
      {
       "nom": "Ajout coach : équilibre 1 pied sur Bosu avec lancers de balle, puis Y-balance",
       "dosage": "3×30 s/côté + 3×5 par direction",
       "consigne": "Proprioception : cheville qui ne tourne pas en trail.",
-      "video": "https://www.youtube.com/results?search_query=single+leg+balance+progression+runners"
+      "video": "https://www.youtube.com/results?search_query=Team+Makou+pliom%C3%A9trie+trail"
      },
      {
       "nom": "Plyo (quand tibias à 0 depuis 2 semaines, 25 mollets 1 pied et 10 sauts 1 pied sans douleur)",
       "dosage": "Pogos 2 pieds 3×20 → saut sur plyobox (redescends en marchant) 3×5 → saut 1 pied tenu 3×5/côté",
-      "consigne": "Avant les critères : rien de plus, les isos font le travail.",
-      "video": "https://www.youtube.com/results?search_query=Team+Makou+pliom%C3%A9trie+trail"
+      "consigne": "Avant les critères : rien de plus, les isos font le travail."
      }
     ]
    }
   },
   "maj": "2026-11-29",
-  "majPar": "Claude"
+  "majPar": "Claude",
+  "programme": [
+   {
+    "du": "2026-12-05",
+    "au": "2026-12-05",
+    "niveau": "1"
+   }
+  ]
  },
  "haut": {
   "nom": "Salle haut du corps",
