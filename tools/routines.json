@@ -521,175 +521,175 @@
   "majPar": "Claude"
  },
  "salle-a": {
-  "nom": "Salle A : force lourde",
+  "nom": "Salle A : force lourde, façon Alfie",
   "famille": "Salle",
   "ordre": 10,
   "quotidien": false,
   "match": "salle a\\b|force lourde|^(?!.*pas de salle jambes)(?!.*pas rattrap)(?!.*salle b\\b).*jambes",
   "niveau": "2",
-  "notes": "Principe Alfie Manthorpe : lourd, peu de répétitions, jamais à l'échec (finis chaque série en pouvant en faire encore 2), pour courir normalement le lendemain. +2,5 kg quand la dernière série passe facilement. Note tes charges. Version kiné (30/11) : 3 séries à 70 %, sans Nordic. Ni la veille d'une séance dure, ni le jour du kiné.",
+  "notes": "Principe Alfie : tout en supersets, 2 séries (3 dès le N2), environ 6 reps avec une charge que tu pourrais soulever 8-10 fois. Jamais à l'échec. Le but : être plus fort, pas courbaturé, et courir normalement le lendemain. +2,5 kg quand c'est facile. Note tes charges. Version kiné : 2 séries à 70 %, sans Copenhague. À éviter pour toi : soulevé de terre classique lourd (dos) → RDL ou trap bar. Squat complet très lourd → demi-squat. Séries à l'échec, gros excentriques et séances type bodybuilding : trop de courbatures pour courir. Sauts, CMJ, box jumps et burpees : pas avant les critères plyo (tibia).",
   "niveaux": {
    "1": {
     "titre": "Version kiné",
-    "duree": "60'",
-    "quand": "Période kiné (jusqu’au 3/12) et semaine allégée : 3 séries à 70 %, sans Nordic",
+    "duree": "45'",
+    "quand": "Période kiné (jusqu’au 3/12) et semaine allégée : 2 séries à 70 %, sans Copenhague",
     "exercices": [
      {
-      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
-      "dosage": "10'",
-      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
+      "dosage": "10 + 10 + 30 s",
+      "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
-      "dosage": "10'",
-      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
+      "dosage": "2 séries à 70 % · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
+      "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
-      "dosage": "3×20 s/côté",
-      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
-      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
+      "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
+      "dosage": "2 séries à 70 % · 6 reps + 15",
+      "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "D. Trap bar deadlift",
-      "dosage": "3×5 à 70 %, 2'30 de récup",
-      "consigne": "La force de base, sans choc pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
+      "dosage": "2 séries à 70 % · 6 reps + 8-10, descente en 3 s",
+      "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "E. Accessoire, 3 tours : mollet 1 pied debout lesté (sans Nordic)",
-      "dosage": "3×10-12/côté à 70 %",
-      "consigne": "Ischios et mollet : la foulée et la périostite.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
+      "dosage": "2 séries à 70 % · 8-10/côté + 6-8/côté",
+      "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
-      "dosage": "3 séries à 70 % · 3×8/côté + 3×10 + 3×6-8",
-      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS5 : crunch lesté (sans Copenhague en version kiné)",
+      "dosage": "2 séries à 70 % · 10-12",
+      "consigne": "Gainage et adducteurs : un genou plus stable.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
-      "dosage": "3 séries à 70 % · 3×45 s + 3×10/côté",
-      "consigne": "Gainage, anti-rotation.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
+      "dosage": "2 séries à 70 % · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
+      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
-      "dosage": "3 séries à 70 % · 3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
-      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
+      "dosage": "2 séries à 70 % · 6-8, 2 s en haut + 12/côté",
+      "consigne": "Grand et moyen fessier : ce qui stoppe la bascule de ton bassin.",
       "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
    },
    "2": {
-    "titre": "Force lourde (Team Makou + coach)",
-    "duree": "70'",
+    "titre": "Façon Alfie, 3 séries",
+    "duree": "60'",
     "quand": "Le mercredi",
     "exercices": [
      {
-      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
-      "dosage": "10'",
-      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
+      "dosage": "10 + 10 + 30 s",
+      "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
-      "dosage": "10'",
-      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
+      "dosage": "3 séries · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
+      "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
-      "dosage": "4×20 s/côté, poussée maximale",
-      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
-      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
+      "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
+      "dosage": "3 séries · 6 reps + 15",
+      "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "D. Trap bar deadlift",
-      "dosage": "4×5 lourd, 2'30 de récup",
-      "consigne": "La force de base, sans choc pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
+      "dosage": "3 séries · 6 reps + 8-10, descente en 3 s",
+      "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "E. Accessoire, 4 tours : Nordic excentrique + mollet 1 pied debout lesté",
-      "dosage": "4×4-5 (descente en 4-5 s) + 4×10-12/côté",
-      "consigne": "Ischios et mollet : la foulée et la périostite.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
+      "dosage": "3 séries · 8-10/côté + 6-8/côté",
+      "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
-      "dosage": "3×8/côté + 3×10 + 3×6-8",
-      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS5 : crunch lesté + Copenhague",
+      "dosage": "3 séries · 10-12 + 20-30 s/côté",
+      "consigne": "Gainage et adducteurs : un genou plus stable.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
-      "dosage": "3×45 s + 3×10/côté",
-      "consigne": "Gainage, anti-rotation.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
+      "dosage": "3 séries · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
+      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
-      "dosage": "3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
-      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
+      "dosage": "3 séries · 6-8, 2 s en haut + 12/côté",
+      "consigne": "Grand et moyen fessier : ce qui stoppe la bascule de ton bassin.",
       "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
    },
    "3": {
-    "titre": "Force lourde +",
-    "duree": "75'",
+    "titre": "Façon Alfie +",
+    "duree": "65'",
     "quand": "Quand le N2 passe facilement 2 semaines de suite, tibias verts. Pas de plyo en Salle A.",
     "exercices": [
      {
-      "nom": "A. Échauffement : hip roll, thoracic clams, walkouts, world's greatest stretch, thoracic roll through, rotation interne de hanche, frog squat, arabesque",
-      "dosage": "10'",
-      "consigne": "La séance Team Makou (Ellis, Rory, Callum).",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "Échauffement, 2 tours : pompes (serrées puis larges) + dead bug + dead bug tenu, après 5' de vélo",
+      "dosage": "10 + 10 + 30 s",
+      "consigne": "Le gainage qui tient ta foulée quand tu fatigues.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "B. Pieds : tennis ball smash, foot bridge, marche sur les pointes, puis marche sur les pointes genoux fléchis",
-      "dosage": "10'",
-      "consigne": "Pied et mollet prêts à porter lourd. Très bon pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS1 : mollet isométrique lourd (smith ou machine), 2 pieds puis 1 pied + kettlebell swing",
+      "dosage": "3 séries · 30 s à 2 pieds, puis 15 s/côté + 10 swings",
+      "consigne": "Iso : renforce mollet et tendon sans courbatures. Le meilleur exo contre ta périostite. Le swing : fessiers et ischios explosifs, sans impact.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "C. Primer : mollet 1 pied isométrique contre la barre bloquée (à la place du CMJ)",
-      "dosage": "4×20 s/côté, poussée maximale",
-      "consigne": "Le CMJ revient quand les critères plyo sont remplis (4×3 sauts).",
-      "video": "https://www.youtube.com/results?search_query=isometric+calf+raise+smith+machine+runners"
+      "nom": "SS2 : demi-squat à la barre + tibial lesté (le CMJ remplacera le tibial quand les critères plyo seront remplis)",
+      "dosage": "4 séries · 6 reps + 15",
+      "consigne": "Quadri : il encaisse les descentes. Le demi-squat charge lourd sans écraser genoux et dos.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "D. Trap bar deadlift",
-      "dosage": "5×5 lourd, 2'30 de récup",
-      "consigne": "La force de base, sans choc pour le tibia.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS3 : RDL à la barre (ou haltères) + mollets assis lourds (soléaire)",
+      "dosage": "4 séries · 6 reps + 8-10, descente en 3 s",
+      "consigne": "RDL : un des 3 exos en or (ischios = la puissance de la foulée). Soléaire : le muscle qui protège le tibia.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "E. Accessoire, 5 tours : Nordic excentrique + mollet 1 pied debout lesté",
-      "dosage": "5×4-5 (descente en 4-5 s) + 5×10-12/côté",
-      "consigne": "Ischios et mollet : la foulée et la périostite.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS4 : pont 1 jambe, pied sur le banc + bulgarian split squat, haltère dans la main opposée",
+      "dosage": "3 séries · 8-10/côté + 6-8/côté",
+      "consigne": "Ta faiblesse fessiers-hanches. Le bulgarian est un des 3 exos en or : une jambe comme en course, et il étire le fléchisseur de hanche.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "F. Superset, 3 tours : step-up barre sur box basse avec montée de genou + rowing haltère buste appuyé + traction prise serrée",
-      "dosage": "3×8/côté + 3×10 + 3×6-8",
-      "consigne": "Jambe d'appui et haut du corps dans le même bloc.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS5 : crunch lesté + Copenhague",
+      "dosage": "3 séries · 10-12 + 20-30 s/côté",
+      "consigne": "Gainage et adducteurs : un genou plus stable.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "G. Tronc, 3 tours : planche sur les avant-bras + Pallof press à la poulie",
-      "dosage": "3×45 s + 3×10/côté",
-      "consigne": "Gainage, anti-rotation.",
-      "video": "https://www.youtube.com/watch?v=VPu3Crl7GGg"
+      "nom": "SS6 : ischio isométrique, talon qui pousse dans le banc à 80-90 % + tractions",
+      "dosage": "3 séries · 20-25 s/côté + 6-8 (garde 1-2 reps en réserve)",
+      "consigne": "Ischios forts sans courbatures. Tractions : un haut du corps équilibré dans la foulée.",
+      "video": "https://www.youtube.com/watch?v=eFhSXaEqsNE"
      },
      {
-      "nom": "H. Ajout coach (tes faiblesses) : hip thrust + mollets assis lourds (soléaire)",
-      "dosage": "3×6-8, 2 s en haut + 3×8-10, descente en 3 s",
-      "consigne": "Grand fessier, et le muscle n°1 contre la périostite.",
+      "nom": "SS7, ajout coach : hip thrust + abduction à la poulie debout",
+      "dosage": "3 séries · 6-8, 2 s en haut + 12/côté",
+      "consigne": "Grand et moyen fessier : ce qui stoppe la bascule de ton bassin.",
       "video": "https://www.youtube.com/results?search_query=hip+thrust+technique+runners"
      }
     ]
