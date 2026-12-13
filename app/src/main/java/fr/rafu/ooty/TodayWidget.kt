@@ -1,6 +1,8 @@
 package fr.rafu.ooty
 
 import android.app.AlarmManager
+import android.app.NotificationChannel
+import android.app.NotificationManager
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
@@ -8,29 +10,49 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
-import java.time.LocalDate
+import java.time.Duration
+import java.time.LocalDateTime
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
+/** Home screen widget: the current step of the evening routine, with Done and mode buttons. */
 class TodayWidget : AppWidgetProvider() {
 
     override fun onUpdate(ctx: Context, mgr: AppWidgetManager, ids: IntArray) {
         render(ctx, mgr, ids)
-        scheduleMidnight(ctx)
-        val pending = goAsync()
-        Thread {
-            try {
-                if (Plan.refresh(ctx)) render(ctx, mgr, ids)
-            } finally {
-                pending.finish()
-            }
-        }.start()
+        schedule(ctx)
     }
 
-    override fun onEnabled(ctx: Context) = scheduleMidnight(ctx)
+    override fun onEnabled(ctx: Context) = schedule(ctx)
+
+    override fun onReceive(ctx: Context, intent: Intent) {
+        when (intent.action) {
+            ACTION_DONE -> {
+                val now = LocalDateTime.now()
+                val i = Routine.current(ctx, now)
+                if (i >= 0) Routine.markDone(ctx, now, i)
+                updateAll(ctx)
+            }
+            ACTION_MODE -> {
+                Routine.setMode(ctx, if (Routine.mode(ctx) == "min") "full" else "min")
+                updateAll(ctx); schedule(ctx)
+            }
+            ACTION_TICK -> {
+                val i = intent.getIntExtra("step", -1)
+                val now = LocalDateTime.now()
+                if (i >= 0 && i !in Routine.done(ctx, now)) notify(ctx, Routine.steps(ctx).getOrNull(i))
+                updateAll(ctx); schedule(ctx)
+            }
+            else -> super.onReceive(ctx, intent)
+        }
+    }
 
     companion object {
+        const val ACTION_DONE = "fr.rafu.ooty.DONE"
+        const val ACTION_MODE = "fr.rafu.ooty.MODE"
+        const val ACTION_TICK = "fr.rafu.ooty.TICK"
+        private const val CHANNEL = "routine"
         private val HEADER = DateTimeFormatter.ofPattern("EEE d MMM", Locale.FRENCH)
 
         fun updateAll(ctx: Context) {
@@ -39,71 +61,73 @@ class TodayWidget : AppWidgetProvider() {
             if (ids.isNotEmpty()) render(ctx, mgr, ids)
         }
 
+        private fun hm(t: String) = t.replace(':', 'h')
+
         fun render(ctx: Context, mgr: AppWidgetManager, ids: IntArray) {
-            val today = LocalDate.now()
-            val views = RemoteViews(ctx.packageName, R.layout.widget_today)
-            val day = try { Plan.day(ctx, today) } catch (_: Exception) { null }
-            val race = try { Plan.nextRace(ctx, today) } catch (_: Exception) { null }
+            val now = LocalDateTime.now()
+            val v = RemoteViews(ctx.packageName, R.layout.widget_today)
+            val steps = Routine.steps(ctx)
+            val done = Routine.done(ctx, now)
+            val cur = Routine.current(ctx, now)
+            val min = Routine.mode(ctx) == "min"
 
-            val header = HEADER.format(today).replace(".", "") + (day?.let { " · Sem. ${it.sem}" } ?: "")
-            views.setTextViewText(R.id.tvHeader, header)
-            views.setTextViewText(R.id.tvCountdown, race?.let {
-                val n = Plan.daysUntil(today, it.date)
-                (if (n == 0L) "Jour J · " else "J-$n · ") + it.name
-            } ?: "")
+            v.setTextViewText(R.id.tvHeader, HEADER.format(now).replace(".", "") + if (min) " · mode minimum" else "")
+            val nm = Routine.shifted(now.toLocalTime())
+            val bed = Routine.shifted(Routine.bedTime(ctx)) - nm
+            v.setTextViewText(R.id.tvCountdown, when {
+                bed > 0 -> "Coucher dans ${bed / 60}h${"%02d".format(bed % 60)}"
+                nm < Routine.shifted(java.time.LocalTime.of(7, 30)) -> "Au lit !"
+                else -> "Lever fait ? Bonne journée"
+            })
+            val s = steps.getOrNull(cur)
+            v.setTextViewText(R.id.tvTime, s?.let { hm(it.time) } ?: "✓")
+            v.setTextViewText(R.id.tvTitle, s?.title ?: "Tout est fait, bravo")
+            v.setTextViewText(R.id.tvDesc, s?.desc ?: "Lever à 7h30 demain.")
+            v.setTextViewText(R.id.tvProgress, steps.indices.joinToString(" ") { if (it in done) "●" else if (it == cur) "◉" else "○" } + "  ${done.size}/${steps.size}")
+            v.setTextViewText(R.id.btnMode, if (min) "Soir normal" else "Je déborde")
 
-            if (day == null) {
-                views.setTextViewText(R.id.tvType, "Hors plan")
-                views.setTextColor(R.id.tvType, ctx.getColor(R.color.t_repos))
-                views.setTextViewText(R.id.tvKm, "")
-                views.setTextViewText(R.id.tvCourse, "Pas de programme pour aujourd'hui")
-                views.setTextViewText(R.id.tvExtras, "")
-            } else {
-                val rest = day.type.startsWith("Repos")
-                views.setTextViewText(R.id.tvType, if (rest) "Repos course" else day.type)
-                views.setTextColor(R.id.tvType, ctx.getColor(colorFor(day.type)))
-                views.setTextViewText(R.id.tvKm, day.km?.takeIf { it > 0 }?.let { fmtKm(it) + " km" } ?: "")
-                views.setTextViewText(R.id.tvCourse, (if (day.done) "✓ " else "") + day.course)
-                val extras = buildList {
-                    day.event?.let { add("★ $it") }
-                    day.kick?.takeIf { !it.startsWith("Repos") }?.let { add((if (Regex("kick|boxe", RegexOption.IGNORE_CASE).containsMatchIn(it)) "🥊 " else "◆ ") + it) }
-                    day.salle?.let { add("🏋 $it") }
-                    day.routine?.let { add("◦ $it") }
-                    if (day.routine?.contains("obilit") != true) add("◦ Mobilité 12' ce soir")
-                }
-                views.setTextViewText(R.id.tvExtras, extras.joinToString("\n"))
-            }
-
-            val open = PendingIntent.getActivity(
-                ctx, 0, Intent(ctx, MainActivity::class.java),
-                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-            )
-            views.setOnClickPendingIntent(R.id.root, open)
-            mgr.updateAppWidget(ids, views)
+            v.setOnClickPendingIntent(R.id.root, PendingIntent.getActivity(
+                ctx, 0, Intent(ctx, MainActivity::class.java), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
+            v.setOnClickPendingIntent(R.id.btnDone, self(ctx, ACTION_DONE, 2))
+            v.setOnClickPendingIntent(R.id.btnMode, self(ctx, ACTION_MODE, 3))
+            mgr.updateAppWidget(ids, v)
         }
 
-        private fun colorFor(type: String) = when {
-            type == "Dure" -> R.color.t_dure
-            type == "Soutenue" -> R.color.t_soutenue
-            type == "COURSE" -> R.color.w_course
-            type == "Vacances" -> R.color.t_vacances
-            type.startsWith("Repos") -> R.color.t_repos
-            else -> R.color.t_facile
-        }
+        private fun self(ctx: Context, action: String, code: Int) = PendingIntent.getBroadcast(
+            ctx, code, Intent(ctx, TodayWidget::class.java).setAction(action),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
 
-        private fun fmtKm(k: Double) = if (k % 1.0 == 0.0) k.toInt().toString() else k.toString().replace('.', ',')
-
-        /** Refreshes the widget just after midnight so the new day shows up. */
-        fun scheduleMidnight(ctx: Context) {
+        /** Wakes the widget at the next step time (to refresh it and send the reminder). */
+        fun schedule(ctx: Context) {
             val am = ctx.getSystemService(AlarmManager::class.java) ?: return
-            val intent = Intent(ctx, TodayWidget::class.java).apply {
-                action = AppWidgetManager.ACTION_APPWIDGET_UPDATE
-                val ids = AppWidgetManager.getInstance(ctx).getAppWidgetIds(ComponentName(ctx, TodayWidget::class.java))
-                putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, ids)
-            }
+            val now = LocalDateTime.now()
+            val (at, step) = Routine.nextTick(ctx, now)
+            val intent = Intent(ctx, TodayWidget::class.java).setAction(ACTION_TICK).putExtra("step", step)
             val pi = PendingIntent.getBroadcast(ctx, 1, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-            val next = LocalDate.now().plusDays(1).atTime(0, 1).atZone(ZoneId.systemDefault()).toInstant().toEpochMilli()
-            am.set(AlarmManager.RTC, next, pi)
+            val ms = at.atZone(ZoneId.systemDefault()).toInstant().toEpochMilli()
+            am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, ms, pi)
+        }
+
+        fun channel(ctx: Context) {
+            val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
+            nm.createNotificationChannel(NotificationChannel(CHANNEL, "Étapes de la routine", NotificationManager.IMPORTANCE_DEFAULT))
+        }
+
+        private fun notify(ctx: Context, s: Routine.Step?) {
+            s ?: return
+            channel(ctx)
+            val nm = ctx.getSystemService(NotificationManager::class.java) ?: return
+            if (!nm.areNotificationsEnabled()) return
+            val open = PendingIntent.getActivity(ctx, 0, Intent(ctx, MainActivity::class.java),
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            val n = android.app.Notification.Builder(ctx, CHANNEL)
+                .setSmallIcon(R.drawable.ic_moon)
+                .setContentTitle("${hm(s.time)} · ${s.title}")
+                .setContentText(s.desc)
+                .setContentIntent(open)
+                .setAutoCancel(true)
+                .build()
+            nm.notify(10, n)
         }
     }
 }

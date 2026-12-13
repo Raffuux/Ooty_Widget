@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Programme Ooty</string>
-    <string name="widget_name">Séance du jour</string>
-    <string name="widget_desc">La séance du jour et le compte à rebours avant la prochaine course</string>
+    <string name="app_name">Routine sommeil</string>
+    <string name="widget_name">Routine du soir</string>
+    <string name="widget_desc">L\'étape du soir en cours et le temps avant le coucher</string>
 </resources>

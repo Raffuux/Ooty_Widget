@@ -4,7 +4,6 @@ plugins {
 }
 
 val runNumber = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-val planBaseUrl = (project.findProperty("planBaseUrl") as String?) ?: ""
 
 android {
     namespace = "fr.rafu.ooty"
@@ -16,7 +15,6 @@ android {
         targetSdk = 34
         versionCode = runNumber
         versionName = "1.$runNumber"
-        buildConfigField("String", "PLAN_BASE_URL", "\"$planBaseUrl\"")
     }
 
     signingConfigs {
@@ -34,8 +32,6 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
     }
-
-    buildFeatures { buildConfig = true }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

@@ -1,12 +1,9 @@
 <resources>
-    <color name="w_bg">#F2FBFCF9</color>
-    <color name="w_ink">#17231F</color>
-    <color name="w_muted">#5D6B64</color>
-    <color name="w_accent">#1F6B52</color>
-    <color name="w_course">#A8833F</color>
-    <color name="t_dure">#C8372D</color>
-    <color name="t_soutenue">#D9822B</color>
-    <color name="t_facile">#3A6F9A</color>
-    <color name="t_repos">#7A8580</color>
-    <color name="t_vacances">#3F8A4A</color>
+    <color name="w_bg">#F20B1226</color>
+    <color name="w_bg_solid">#0B1226</color>
+    <color name="w_card">#121C38</color>
+    <color name="w_ink">#EEF1FB</color>
+    <color name="w_muted">#9AA6C8</color>
+    <color name="w_accent">#FFD166</color>
+    <color name="w_ok">#7AD3A8</color>
 </resources>
